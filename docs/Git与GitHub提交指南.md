@@ -72,8 +72,13 @@ https://github.com/你的用户名/heap-note-ctf-challenge.git
 
 ### 步骤 1：进入目录并初始化
 
+> **路径写法**：Git Bash 用 `/d/workspace/...`；**PowerShell 用 `D:\workspace\...`**。下文命令在两种终端都能跑，只有 `cd` 这一行需按终端改写。
+
 ```bash
-cd /d/workspace/projects/python/benchs/heap-ctf-challenge
+# PowerShell:
+cd D:\workspace\projects\python\benchs\heap-ctf-challenge
+# Git Bash:
+# cd /d/workspace/projects/python/benchs/heap-ctf-challenge
 git init
 git status
 ```
