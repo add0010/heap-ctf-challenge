@@ -12,15 +12,15 @@
 最终结构（与你下载的 ZIP 对应）：
 
 ```
-王以恒_202628013229016_EX2A/
-├── 王以恒_202628013229016_ex2A_src/     # 源码文件夹
+王以恒_202628013229016_EX2B/
+├── 王以恒_202628013229016_ex2B_src/     # 源码文件夹
 │   ├── heap_note.c
 │   ├── Makefile
 │   ├── exp.py
 │   ├── check_env.sh
 │   └── README.md
-├── 王以恒_202628013229016_ex2A_play.mp4 # 演示视频
-└── 王以恒_202628013229016_ex2A_report.pdf # 报告
+├── 王以恒_202628013229016_ex2B_play.mp4 # 演示视频
+└── 王以恒_202628013229016_ex2B_report.pdf # 报告
 ```
 
 ---
@@ -100,7 +100,7 @@ git commit -m "Add pwntools exploit: unsorted bin leak + tcache poisoning"
 ### 步骤 4：第三次提交——文档与报告
 
 ```bash
-git add writeup/ docs/ check_env.sh "王以恒_202628013229016_ex2A_report.pdf"
+git add writeup/ docs/ check_env.sh "王以恒_202628013229016_ex2B_report.pdf"
 git commit -m "Add detailed writeup, demo guide and lab report"
 ```
 
@@ -182,5 +182,5 @@ git push                                    # 推送到 GitHub
 - [ ] 至少有 3 条 commit 记录（能看出开发过程）
 - [ ] 仓库包含：源码、exp、writeup、报告、演示视频
 - [ ] ZIP 包已生成且不加密
-- [ ] ZIP 内文件夹与文件命名符合 `王以恒_202628013229016_ex2A_*` 格式
+- [ ] ZIP 内文件夹与文件命名符合 `王以恒_202628013229016_ex2B_*` 格式
 - [ ] 截止时间：2026 年 12 月 10 日 23:55
